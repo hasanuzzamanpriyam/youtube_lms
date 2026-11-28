@@ -1,0 +1,38 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Environment
+.env
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+storage/logs/*.log
+!storage/logs/.gitkeep
+
+# Cache
+bootstrap/cache/*.php
+!bootstrap/cache/.gitkeep
+
+# Generated
+public/storage
+public/build
+public/hot
+
+# Testing
+.phpunit.result.cache
+coverage/
+
+# Misc
+*.log
+*.cache
